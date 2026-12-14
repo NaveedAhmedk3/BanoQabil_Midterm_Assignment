@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📄 Chat with Your Documents (PDF Q&A Bot)
 
 A RAG (Retrieval-Augmented Generation) chatbot. Upload a PDF (research paper, manual, contract) and ask questions. Answers are generated from the document only and cite the source page.
@@ -57,3 +58,6 @@ Open http://127.0.0.1:7860 in your browser.
 
 ## Author
 Naveed Ahmed
+=======
+# BanoQabil_Midterm_Assignment
+>>>>>>> ffd35afa94c2e420499fcf06d1df8d6e520a6db3
