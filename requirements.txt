@@ -1,0 +1,6 @@
+pinecone-client==5.0.1
+groq
+pypdf
+gradio<5
+pydantic==2.10.6
+python-dotenv
