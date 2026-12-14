@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # 📄 Chat with Your Documents (PDF Q&A Bot)
 
 A RAG (Retrieval-Augmented Generation) chatbot. Upload a PDF (research paper, manual, contract) and ask questions. Answers are generated from the document only and cite the source page.
